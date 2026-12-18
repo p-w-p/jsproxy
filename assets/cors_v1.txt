@@ -1,0 +1,53 @@
+# CORS 白名单
+# 带有 access-control-allow-origin: * 的站点，直连不走代理
+
+# CDN
+cdn.jsdelivr.net
+unpkg.com
+cdnjs.cloudflare.com
+cdn.bootcss.com
+use.fontawesome.com
+fast.fonts.net
+script.hotjar.com
+
+# GitHub
+github.githubassets.com
+avatars0.githubusercontent.com
+avatars1.githubusercontent.com
+avatars2.githubusercontent.com
+avatars3.githubusercontent.com
+
+# Google
+ssl.google-analytics.com
+
+# Alibaba
+at.alicdn.com
+img.alicdn.com
+g.alicdn.com
+i.alicdn.com
+gw.alicdn.com
+assets.alicdn.com
+
+# Baidu
+gh.bdstatic.com
+
+# Zhihu
+static.zhihu.com
+pic1.zhimg.com
+pic2.zhimg.com
+pic3.zhimg.com
+pic4.zhimg.com
+pic5.zhimg.com
+
+# Bilibili
+upos-hz-mirrorakam.akamaized.net
+s1.hdslb.com
+s2.hdslb.com
+s3.hdslb.com
+
+# Others
+static.cnodejs.org
+static2.cnodejs.org
+static.geetest.com
+cdn.kastatic.org
+cdn.ampproject.org
